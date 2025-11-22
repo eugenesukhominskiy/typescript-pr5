@@ -1,0 +1,15 @@
+{
+  "name": "typescript-pr5",
+  "version": "1.0.0",
+  "description": "Базові компоненти інтернет-магазину з використанням Generic типів у TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
+
